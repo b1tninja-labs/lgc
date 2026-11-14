@@ -47,7 +47,7 @@ dev = [
   # first being able to build one, so the build dependency belongs in the dev group.
   "build",
 ]
-codec = ["pathattr>0.1"]
+codec = ["pathattr>=0.1"]
 
 [project.urls]
 Homepage = "https://github.com/b1tninja/lgc"
