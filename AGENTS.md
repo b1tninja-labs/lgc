@@ -1,6 +1,6 @@
 # Instructions for coding agents
 
-Typed looking glass clients: the de-facto LGC and LGS wire protocol, HTTP and SSH backends, and vendor output parsers that produce pathattr objects.
+Typed looking glass clients: the de-facto LGC and LGS wire protocol, HTTP and SSH backends, and vendor output parsers that produce bgpspy.codec objects.
 
 Primary documents are listed in `docs/rfc-map.md` with statuses and known errata.
 The obligation table in `ROADMAP.md` records what is owed, and `README.md` explains

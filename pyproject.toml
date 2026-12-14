@@ -10,7 +10,7 @@ name = "lgc"
 dynamic = ["version"]
 # The description names the protocol and the documents, because that is the only text
 # a person searching PyPI will read before deciding this is the library they need.
-description = "Typed looking glass clients: the de-facto LGC and LGS wire protocol, HTTP and SSH backends, and vendor output parsers that produce pathattr objects"
+description = "Typed looking glass clients: the de-facto LGC and LGS wire protocol, HTTP and SSH backends, and vendor output parsers that produce bgpspy.codec objects"
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.12"
@@ -47,7 +47,7 @@ dev = [
   # first being able to build one, so the build dependency belongs in the dev group.
   "build",
 ]
-codec = ["pathattr>=0.1"]
+codec = ["bgpspy>=0.0.1"]
 
 [project.urls]
 Homepage = "https://github.com/b1tninja/lgc"

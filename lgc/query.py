@@ -3,7 +3,7 @@
 ``rib`` and ``detail`` build the guarded request, send it with ``transport.call`` and return what
 the server said, untouched: a ``Success``, ``Fail`` or ``Error`` whose ``data["output"]`` is the
 text the router printed. No typed BGP object is made, because that text is vendor-specific (the
-RFC 8522 sec. 3.2 examples are Cisco-style) and carries no wire attributes for ``pathattr`` to
+RFC 8522 sec. 3.2 examples are Cisco-style) and carries no wire attributes for ``bgpspy.codec`` to
 decode; typed results need a per-device parser (ROADMAP.md, ``parsers.per-device-fixtures``).
 """
 

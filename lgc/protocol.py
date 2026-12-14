@@ -4,7 +4,7 @@ A request is built by ``guard.assert_read_only`` (``encode_request`` is the same
 name the roadmap uses). A response is the JSON body RFC 8522 sec. 2.3 describes, in the JSend shape
 of its Appendix A: ``status`` is ``success``, ``fail`` or ``error``. Results stay raw: ``data`` is
 the server's JSON object as sent, and the typed accessors read only the members sec. 2.3.1 names.
-Turning ``output`` text into BGP objects is a parser's job and waits on ``pathattr``
+Turning ``output`` text into BGP objects is a parser's job and waits on ``bgpspy.codec``
 (ROADMAP.md).
 
 The body is untrusted input. It is size-checked before it is parsed, decoded as strict UTF-8,

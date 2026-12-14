@@ -17,7 +17,7 @@ Examples:
 def build_parser():
     return argparse.ArgumentParser(
         prog="lgc",
-        description="Looking glass client for RFC 8522 (Looking Glass Command Set): a read-only request builder, an HTTPS backend and, once pathattr has the codec, parsers that produce typed objects",
+        description="Looking glass client for RFC 8522 (Looking Glass Command Set): a read-only request builder, an HTTPS backend and, once bgpspy.codec has the codec, parsers that produce typed objects",
         epilog=USAGE,
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
