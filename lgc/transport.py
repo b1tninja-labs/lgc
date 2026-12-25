@@ -188,10 +188,13 @@ async def _read_response(
         if int(text) > budget.max_body:
             raise TransportError("response body exceeds the body budget")
         return status, headers, await reader.readexactly(int(text))
-    body = await reader.read(budget.max_body + 1)
-    if len(body) > budget.max_body:
-        raise TransportError("response body exceeds the body budget")
-    return status, headers, body
+    # Close-delimited: one read returns only what has arrived, so read on until EOF.
+    body = bytearray()
+    while piece := await reader.read(budget.max_body + 1 - len(body)):
+        body += piece
+        if len(body) > budget.max_body:
+            raise TransportError("response body exceeds the body budget")
+    return status, headers, bytes(body)
 
 
 async def _read_chunked(reader: asyncio.StreamReader, limit: int) -> bytes:
